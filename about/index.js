@@ -106,8 +106,8 @@ const games = [
     title: "TETR.IO",
     accent: "#80c9c0",
     artwork: "assets/games/tetrio.jpg",
-    hours: 700,
-    thoughts: "my current addiction. im around SS in league, although i mostly play quick play.",
+    hours: 800,
+    thoughts: "my current addiction. im around SS in league, although i mostly play quick play. i don’t really enjoy league because it’s stressful and also not rewarding, so i would rather play the other gamemodes.\n\ni’m somewhat proficient in allspin, and i love doing revive runs! i was able to find so many new friends through this game. it also inspired some of my projects!",
     highlights: [
       {
         title: "harbinger :3",
@@ -131,14 +131,14 @@ const games = [
     artwork: "assets/games/deltarune.jpg",
     hours: 100,
     flavourText: "\"Despite everything, it's still you.\"",
-    thoughts: "this game means a lot to me, i picked it up around when the pandemic hit and it's been a meaningful part of my life ever since. one of the few games that have really stuck with me, and i can't wait for the next chapters!",
+    thoughts: "this game means a lot to me, i picked it up around when the pandemic hit and it's been a meaningful part of my life ever since. one of the few games that have really stuck with me, and i can't wait for the next chapters! i’m a big fan of the music in this game and undertale for that matter, and that’s likely what you’ll catch me listening to!",
   },
   {
     title: "Big Walk",
     accent: "#d1bd86",
     artwork: "assets/games/big-walk.jpg",
     hours: 40,
-    thoughts: "big walk means a lot to me because of the people i played it with. every time we had a session, it was mainly about the people i was playing with and not the game. and before we started, i barely knew the group, and i'd really wanted a chance to get to know everyone better.\n\nthe most memorable thing was how everyone was looking out for each other, and i was really happy that i felt welcomed and included while playing. by the time we reached the final section, i was getting pretty emotional. i'm so greatful i got to share this experience with them, and even happier that i got to get closer to everyone because of it. <3",
+    thoughts: "big walk means a lot to me because of the people i played it with. every time we had a session, it was mainly about the people i was playing with and not the game. and before we started, i barely knew the group, and i'd really wanted a chance to get to know everyone better.\n\nthe most memorable thing was how everyone was looking out for each other, and i was really happy that i felt welcomed and included while playing. i'm so greatful i got to share this experience with them, and even happier that i got to get closer to everyone because of it. <3",
     highlights: [
       {
         title: "hanging out",
@@ -158,6 +158,7 @@ const games = [
     accent: "#99b9db",
     artwork: "assets/games/hollowknight.jpg",
     hours: 120,
+    thoughts: "this game is cool! im not a hardcore fan but i like watching content on the game and enjoy doing randomisers on the game sometimes. i enjoy fighting most of the bosses and listening to all the music!",
   },
   {
     title: "Phigros",
